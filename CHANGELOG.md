@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.1](https://github.com/shigechika/boxadm-mcp/compare/v0.13.0...v0.13.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#82](https://github.com/shigechika/boxadm-mcp/issues/82)) ([c474741](https://github.com/shigechika/boxadm-mcp/commit/c4747413486c737549e78fa0a8464b7d5afbfa58))
+
 ## [0.13.0](https://github.com/shigechika/boxadm-mcp/compare/v0.12.0...v0.13.0) (2026-11-14)
 
 
